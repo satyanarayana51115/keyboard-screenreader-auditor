@@ -71,12 +71,14 @@ python demo_showcase.py
 
 ## 📊 Audit Execution Proof
 
-*  Broken Checkout (/broken-a11y): 
-   Caught all 5 WCAG violations (KEYBOARD_TRAP, INVISIBLE_FOCUS_RING, MISSING_ALT_TEXT, UNLABELED_INPUT, NON_SEMANTIC_CONTROL).
+* **Broken Checkout (`/broken-a11y`):** Caught all **5 WCAG violations** (`KEYBOARD_TRAP`, `INVISIBLE_FOCUS_RING`, `MISSING_ALT_TEXT`, `UNLABELED_INPUT`, `NON_SEMANTIC_CONTROL`).
+* **Compliant Checkout (`/accessible-a11y`):** Certified **0 violations** with clean sequential Tab navigation (`promo-input` → `email-input` → `BUTTON`).
 
-*  ​Compliant Checkout (/accessible-a11y): Certified 0 violations with clean sequential Tab navigation (promo-input → email-input → BUTTON).
+### 💻 Terminal Pytest Governance Execution
+![Terminal A11y Audit](assets/terminal_a11y_audit.png)
 
-​(See assets/ folder for terminal execution screenshots, self-contained HTML governance report, and split-screen demo video a11y_audit_demo.mp4.)
+### 📄 Self-Contained HTML Governance Report
+![HTML A11y Report](assets/a11y_audit_html_report.png)
 
 ---
 
