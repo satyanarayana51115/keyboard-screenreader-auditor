@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache & Build
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+
+# Temporary Test Reports (assets)
+report.html
+*.log
