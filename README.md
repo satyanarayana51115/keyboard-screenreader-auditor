@@ -35,9 +35,12 @@ keyboard-screenreader-auditor/
 │   └── a11y_engine.py       # Zero-LLM Playwright DOM & Keyboard Tab-sequence auditor
 ├── tests/
 │   └── test_a11y_audit.py   # Pytest governance suite certifying violations & compliance
-├── assets/                  # Execution proof, HTML audit report & split-screen demo
+├── assets/                  # Execution proof screenshots & HTML governance report
+├── .gitattributes           # Excludes generated HTML reports from language stats
+├── .gitignore               # Ignores virtual environments, caches & local video files
 ├── demo_showcase.py         # Visual split-screen live demo runner
 ├── pytest.ini
+├── README.md
 └── requirements.txt
 ```
 
